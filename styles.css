@@ -236,6 +236,7 @@ h1 {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.7rem;
   margin-top: 1.3rem;
 }
@@ -271,6 +272,21 @@ h1 {
   height: 2.3rem;
   padding: 0;
   border-radius: 999px;
+}
+
+.button-blog {
+  height: 2.3rem;
+  padding: 0 0.95rem;
+  color: var(--bg);
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.button-blog:hover {
+  color: var(--bg);
+  background: var(--accent);
 }
 
 .button-icon i {
